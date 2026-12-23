@@ -1,0 +1,6 @@
+LaMa Core ML mirror
+
+This repository redistributes, without modification:
+
+- LaMa (https://github.com/advimman/lama), by the LaMa authors, licensed under the Apache License, Version 2.0.
+- Its Core ML conversion (https://huggingface.co/mlboydaisuke/LaMa-CoreML, revision 5ed76e3799ab4cad31381750d29880c267477e18), licensed under the Apache License, Version 2.0.
